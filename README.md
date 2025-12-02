@@ -69,3 +69,5 @@ Full SQL queries and outputs are included in the `blinkIT.sql` file.
 ## File Included
 
 - `blinkIT.sql` – Contains all 51 SQL queries and results for the BlinkIT case study.
+- `BlinkIT datasets.txt` - Contains data
+
